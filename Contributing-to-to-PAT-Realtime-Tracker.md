@@ -16,7 +16,7 @@ After you have been given permission, you must have these things:
 2. Debug and Production Authorization Keys for Google Maps - obtained at the [Google Console Developer site](https://console.developers.google.com)
     * Debug Key must be placed in /app/src/debug/res/values/google_maps_api.xml
     * Production Key must be placed in /app/src/release/res/values/google_maps_api.xml
-3. a hidden class which must be copied to /app/src/main/java/rectangledbmi/com/pittsburghrealtimetracker/hidden$
+3. a hidden class which must be copied to /app/src/main/java/rectangledbmi/com/pittsburghrealtimetracker/hidden - given to you with permission....
 
 # Git Flow Guideline
 
