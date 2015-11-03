@@ -32,13 +32,13 @@ There are two release branches, and the rest are considered code branches, where
     3. Must be approved from the pull request
 * After the above is met, the changes must be merged.
 
-From here, when a release is ready, code will be built and then merged into the [real-beta](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/real_beta) branch.
+From here, when a release is ready, code will be built and then merged into the [real_beta branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/real_beta).
 
 ## Release Branch Guidelines
 
 ### Pushing Your Code to the App
 
-* Code will be branched from the [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default); otherwise, we will close the branch.
+* Code will be branched from the [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default); otherwise, we will reject everything from the branch.
 * Feature branches should stay up to date (merged) with the latest from the latest [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default) pull.
 * Code that is ready, as in considered to be at least in beta and has been merged with the [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default), should be pull requested into the [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default).
 * Code must be approved to be merged into the [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default) with a comment confirmation to merge the feature.
