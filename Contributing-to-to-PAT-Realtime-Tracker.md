@@ -17,3 +17,36 @@ After you have been given permission, you must have these things:
     * Debug Key must be placed in /app/src/debug/res/values/google_maps_api.xml
     * Production Key must be placed in /app/src/release/res/values/google_maps_api.xml
 3. a hidden class which must be copied to /app/src/main/java/rectangledbmi/com/pittsburghrealtimetracker/hidden$
+
+# Git Flow Guideline
+
+There are two release branches, and the rest are considered code branches, where code is updated to. All code that will be put into the [default](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default) branch.
+
+## [Default Branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default) Guidelines
+
+* It is discouraged to make changes directly to the default branch.
+* All features must be branched from here.
+* All code from features will be...
+    1. At least in the beta stage
+    2. Must be pull requested
+    3. Must be approved from the pull request
+* After the above is met, the changes must be merged.
+
+From here, when a release is ready, code will be built and then merged into the [real-beta](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/real-beta) branch.
+
+## Release Branch Guidelines
+
+### Pushing Your Code to the App
+
+* Code will be branched from the [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default); otherwise, we will close the branch.
+* Feature branches should stay up to date (merged) with the latest from the latest [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default) pull.
+* Code that is ready, as in considered to be at least in beta and has been merged with the [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default), should be pull requested into the [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default).
+* Code must be approved to be merged into the [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default) with a comment confirmation to merge the feature.
+* When the feature is done, 
+
+
+## Release Branches
+
+Release branches are for Play Store releases.
+
+1. [real-beta](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/real-beta) - All code here is for the beta release of PAT Realtime Tracker. All changes must be added from the [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default).
