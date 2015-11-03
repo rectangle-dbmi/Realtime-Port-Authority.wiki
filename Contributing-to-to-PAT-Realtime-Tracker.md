@@ -32,7 +32,7 @@ There are two release branches, and the rest are considered code branches, where
     3. Must be approved from the pull request
 * After the above is met, the changes must be merged.
 
-From here, when a release is ready, code will be built and then merged into the [real-beta](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/real-beta) branch.
+From here, when a release is ready, code will be built and then merged into the [real-beta](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/real_beta) branch.
 
 ## Release Branch Guidelines
 
@@ -49,4 +49,5 @@ From here, when a release is ready, code will be built and then merged into the 
 
 Release branches are for Play Store releases.
 
-1. [real-beta](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/real-beta) - All code here is for the beta release of PAT Realtime Tracker. All changes must be added from the [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default).
+1. [real-beta](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/real_beta) - All code here is for the beta release of PAT Realtime Tracker. All changes must be added from the [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default) only.
+2. [master](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/master) - This is all code inside the Production APK from the Play Store.
