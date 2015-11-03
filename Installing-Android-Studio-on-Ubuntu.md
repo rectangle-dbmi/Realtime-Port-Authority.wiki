@@ -1,9 +1,9 @@
 #Prequisites:
-- [Oracle Java 8](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html)
+- [Oracle Java 7 and 8](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html)
 - [32-Bit Libraries](http://askubuntu.com/questions/454253/how-to-run-android-sdk-in-ubuntu-64-bits)
 
 #Instructions:
-1. Install Oracle Java 7 (might as well install 8 also if you want)
+1. Install Oracle Java 7 and 8
 	- `sudo add-apt-repository ppa:webupd8team/java`
 	- `sudo apt-get update`
 	- `sudo apt-get install oracle-java7-installer`
