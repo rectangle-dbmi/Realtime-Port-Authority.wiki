@@ -50,4 +50,4 @@ From here, when a release is ready, code will be built and then merged into the 
 Release branches are for Play Store releases.
 
 1. [master](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/master) - This has the main code for release and perfectly stable versions of the app.
-2. tags -> as of 5.0, we will be using tags based on the master branch.
+2. tags -> as of 5.0, we will be using tags based on the master branch for releases.
