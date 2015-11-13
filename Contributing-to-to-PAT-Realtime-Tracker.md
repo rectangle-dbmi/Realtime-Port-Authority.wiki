@@ -49,5 +49,5 @@ From here, when a release is ready, code will be built and then merged into the 
 
 Release branches are for Play Store releases.
 
-1. [real-beta](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/real_beta) - All code here is for the beta release of PAT Realtime Tracker. All changes must be added from the [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default) only.
-2. [master](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/master) - This is all code inside the Production APK from the Play Store.
+1. [master](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/master) - This has the main code for release and perfectly stable versions of the app.
+2. tags -> as of 5.0, we will be using tags based on the master branch.
