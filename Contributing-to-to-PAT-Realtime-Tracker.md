@@ -16,7 +16,8 @@ After you have been given permission, you must have these things:
 2. Debug and Production Authorization Keys for Google Maps - obtained at the [Google Console Developer site](https://console.developers.google.com)
     * Debug Key must be placed in /app/src/debug/res/values/google_maps_api.xml
     * Production Key must be placed in /app/src/release/res/values/google_maps_api.xml
-3. a hidden class which must be copied to /app/src/main/java/rectangledbmi/com/pittsburghrealtimetracker/hidden - given to you with permission....
+3. [Android Studio](https://developer.android.com/sdk/index.html)
+4. [Oracle Java JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) -> Linux users, please use a package instead to install it
 
 # Git Flow Guideline
 
