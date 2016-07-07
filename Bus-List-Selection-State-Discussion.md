@@ -41,6 +41,8 @@ We are to convene in our Slack Channel.
     * @Epicstar is particularly vehemently against auto selection when map moves
     * However, @theandroidmaster seems willing to scrap selection in favor of this
 
+We came to an easy agreement for the first feature, but lots of pushback on scrapping selection and came to an agreement with an option to turn these features off/on.
+
 ## Searching by Text
 
 Two ideas came up here... pretty much use text to search on buses
