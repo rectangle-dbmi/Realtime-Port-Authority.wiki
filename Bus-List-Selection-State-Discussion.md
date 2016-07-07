@@ -11,6 +11,7 @@ Currently, [Pull Request #285](https://github.com/rectangle-dbmi/Realtime-Port-A
 We need a new way to represent the Bus List. 
 
 Today, we will discuss three things:
+
 1. Long-term state of the Bus List Selection
 * Short-Term fix [Pull Request #285](https://github.com/rectangle-dbmi/Realtime-Port-Authority/pull/285)
 * How can we transition from the short term solution to a long term solution
