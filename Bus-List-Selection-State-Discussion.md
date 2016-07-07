@@ -3,7 +3,7 @@ The current state of the Bus List looks like ![this](https://lh3.googleuserconte
 However there are some limitations here:
 * This resides in a Fragment that attaches to the DrawerLayout Programmatically as a [Navigation Drawer](https://material.google.com/patterns/navigation-drawer.html?authuser=2)
 * [Navigation Drawer](https://material.google.com/patterns/navigation-drawer.html?authuser=2) is used to navigate between different pages in the app. Our app uses this as a selection to change the state of the map, which is not the point of the navigation drawer.
-* Furthermore, the [Navigation Drawer](https://material.google.com/patterns/navigation-drawer.html?authuser=2) must be a top level layer, which the bus list selection is not.
+* Furthermore, the [Navigation Drawer](https://material.google.com/patterns/navigation-drawer.html?authuser=2) must be a top level layer, which the bus list selection is. The Toolbar should not be behind the Navigation Drawer.
 * Hence, our use of the [Navigation Drawer](https://material.google.com/patterns/navigation-drawer.html?authuser=2) is not to material spec.
 
 Currently, [Pull Request #285](https://github.com/rectangle-dbmi/Realtime-Port-Authority/pull/285) needs to be pushed but is blocked because of this. This is because the Snackbar is a layer underneath the Navigation Drawer when it should be at a level above it.
