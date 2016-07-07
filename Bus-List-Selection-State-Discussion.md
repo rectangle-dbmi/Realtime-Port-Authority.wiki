@@ -18,8 +18,41 @@ Today, we will discuss three things:
 
 We are to convene in our Slack Channel.
 
-Attendees:
+# Attendees:
 * @Epicstar
 * @mikeantonacci
 * @TheAndroidMaster
-* Pgh_bus_info
+* Pgh_bus_info_team
+
+# Suggestions
+
+## Nearest Buses Selection
+
+### Description
+
+* Auto select of nearest buses
+* have the buses be autoselected while moving the map 
+
+### Problems
+
+* What is the definition of "nearest?"
+* What does this mean to the state of bus selection? 
+    * @Epicstar and @mikeantonacci think the 2nd feature may bury the selection which was, coincidentally, one of the main selling points of the app. @pgh_bus_info_team agrees with this sentiment
+    * @Epicstar is particularly vehemently against auto selection when map moves
+    * However, @theandroidmaster seems willing to scrap selection in favor of this
+
+## Searching by Text
+
+Two ideas came up here... pretty much use text to search on buses
+
+* @mikeantonacci and @Epicstar want the feature but want a filtered search
+* @theandroidmaster originally wanted an actual autocomplete search
+
+## Where will the selection reside?
+
+* @Epicstar suggested a FAB that will open a floating list and search with a text box
+* @theandroidmaster wants this in a different setting
+    * will expose many other features to the app if in another screen
+    * pushback from both @Epicstar and @mikeantonacci since manual selection to them is an important feature
+
+Will pick this up on another day.
