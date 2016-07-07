@@ -1,4 +1,4 @@
-The current state of the Bus List looks like ![this](https://photos.google.com/share/AF1QipNDoHJP-XycXyWuct8aNy13pdgsjtLPv2sHBwEGMm_RlVryTNI2Q6RY4b_tp97QbA?key=MXNiczl0NnFUaE5jSkwzNjh5dG5mYTg5T2tDZlRR).
+The current state of the Bus List looks like ![this](https://lh3.googleusercontent.com/azyZE1GTpzozTPoh08ToyXa38TE5C16tEPZmGlBl02xKYDJEpfmB9AnwUUAv2jcUkQ=h900-rw).
 
 However there are some limitations here:
 * This resides in a Fragment that attaches to the DrawerLayout Programmatically as a [Navigation Drawer](https://material.google.com/patterns/navigation-drawer.html?authuser=2)
