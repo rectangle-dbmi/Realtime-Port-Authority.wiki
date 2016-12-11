@@ -13,13 +13,18 @@ In addition, if you want to directly communicate with us, please notify [us](htt
 After you have been given permission, you must have the following:
 
 1. Retrieve API Keys and set them in `</path/to/repo/root>/secrets.properties`.... see [secrets.example.properties](https://github.com/rectangle-dbmi/Realtime-Port-Authority/blob/default/secrets.example.properties) as a template
+
     a. [Port Authority TrueTime API Key](http://www.portauthority.org/paac/CompanyInfoProjects/DeveloperResources.aspx)
-        * requires a Port Authority TrueTime Account
-        * `pat_api` in `secrets.properties`
-    b [Google Maps API Debug and Release Keys](https://developers.google.com/maps/documentation/android-api/signup)
+
+        - requires a Port Authority TrueTime Account
+        - `pat_api` in `secrets.properties`
+
+    b. [Google Maps API Debug and Release Keys](https://developers.google.com/maps/documentation/android-api/signup)
+
         * Debug Key -> `google_maps_api_debug` in `secrets.properties`
         * Release Key -> `google_maps_api_release` in `secrets.properties`
         * **For older contributors:** You must delete your old Google Maps res values... Locations:
+
             a. `/app/src/debug/res/values/google_maps_api.xml` -> Debug Key
             b. `/app/src/release/res/values/google_maps_api.xml`-> Release Key
     c. **NOTE:** Make sure to store these keys securely as `secrets.properties` may be deleted by git automatically as you change branches
