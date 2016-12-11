@@ -10,7 +10,6 @@
 2. Install Android Studio
         - must have [Ubuntu-Make](https://wiki.ubuntu.com/ubuntu-make)... if below 16.04, install via ppa
 	- `umake android`
-3. Install the update that pops up (would be 1.0.2)
 4. Install the SDK Manager and install
 	- API 16 to the most recent (21 atm)
 	- Google Play Services
