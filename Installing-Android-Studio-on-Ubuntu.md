@@ -1,6 +1,3 @@
-#Prequisites:
-- [Oracle Java 8](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html)
-
 #Instructions:
 1. Install Oracle Java 8
 	- `sudo add-apt-repository ppa:webupd8team/java`
