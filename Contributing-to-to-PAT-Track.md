@@ -8,18 +8,30 @@ In addition, incoming contributers should contact one of [us](https://github.com
 
 In addition, if you want to directly communicate with us, please notify [us](https://github.com/orgs/rectangle-dbmi/teams/core) and we'll give you an invite to join our [Slack Channel](https://rectanglel.slack.com).
 
-# Requirements
+# Instructions
 
-After you have been given permission, you must have these things:
-
-1. [Port Authority TrueTime API Key](http://www.portauthority.org/paac/CompanyInfoProjects/DeveloperResources.aspx)
-    * requires a Port Authority TrueTime Account
-    * Must be placed in [line 19 of /gradle.properties](https://github.com/rectangle-dbmi/Realtime-Port-Authority/blob/master/gradle.properties#L19)
-2. Debug and Production Authorization Keys for Google Maps - obtained at the [Google Console Developer site](https://console.developers.google.com)
-    * Debug Key must be placed in /app/src/debug/res/values/google_maps_api.xml
-    * Production Key must be placed in /app/src/release/res/values/google_maps_api.xml
-3. [Android Studio](https://developer.android.com/sdk/index.html)
-4. [Oracle Java JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) -> Linux users, please use a package instead to install it
+After you have been given permission, you must have the following:
+1. Retrieve API Keys and set them in `</path/to/repo/root>/secrets.properties`.... see [secrets.example.properties](https://github.com/rectangle-dbmi/Realtime-Port-Authority/blob/default/secrets.example.properties) as a template
+    a. [Port Authority TrueTime API Key](http://www.portauthority.org/paac/CompanyInfoProjects/DeveloperResources.aspx)
+        * requires a Port Authority TrueTime Account
+        * `pat_api` in `secrets.properties`
+    b [Google Maps API Debug and Release Keys](https://developers.google.com/maps/documentation/android-api/signup)
+        * Debug Key -> `google_maps_api_debug` in `secrets.properties`
+        * Release Key -> `google_maps_api_release` in `secrets.properties`
+        * **For older contributors:** You must delete your old Google Maps res values... Locations:
+            a. `/app/src/debug/res/values/google_maps_api.xml` -> Debug Key
+            b. `/app/src/release/res/values/google_maps_api.xml`-> Release Key
+    c. **NOTE:** Make sure to store these keys securely as `secrets.properties` may be deleted by git automatically as you change branches
+2. install [Android Studio](https://developer.android.com/sdk/index.html)
+3. install [Oracle Java JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) -> Linux users, please use a package instead to install it
+4. Install From the Android SDK using Android Studio
+    a. Android SDKs from API 16 to present
+    b. All Google Support libraries
+    c. Latest Google Play Services
+5. Open the Project as an "Existing Project"... You must follow the instructions below; otherwise, Android Studio won't open the project correctly
+    a. File -> Open
+    b. go to repo root
+    c. open it using the repo's `settings.gradle`
 
 # Git Flow Guideline
 
