@@ -11,6 +11,7 @@ In addition, if you want to directly communicate with us, please notify [us](htt
 # Instructions
 
 After you have been given permission, you must have the following:
+
 1. Retrieve API Keys and set them in `</path/to/repo/root>/secrets.properties`.... see [secrets.example.properties](https://github.com/rectangle-dbmi/Realtime-Port-Authority/blob/default/secrets.example.properties) as a template
     a. [Port Authority TrueTime API Key](http://www.portauthority.org/paac/CompanyInfoProjects/DeveloperResources.aspx)
         * requires a Port Authority TrueTime Account
