@@ -41,11 +41,10 @@ There are two release branches, and the rest are considered code branches, where
 ## Pushing Your Code to the App
 
 It is in best practice that changes to the app from a fork should be in its own feature branch.
-* for outside contributors, make changes on your own fork then make a pull request
+* for outside contributors, make changes on your own fork
 * New code should be branched from the [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default); otherwise, we will reject everything from the pull request.
 * Feature branches should stay up to date (merged) with the latest from the latest [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default) pull.
-* Code that is ready, as in considered to be at least in beta and has been merged with the [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default), should be pull requested into the [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default).
-* Code must be approved to be merged into the [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default) with a comment confirmation to merge the feature.
+* Code must be approved to be merged into the [default branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default)
 * When the feature is done, it is recommended to close the branch.
 
 ## [Default Branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default) Guidelines
