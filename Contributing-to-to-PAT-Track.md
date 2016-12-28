@@ -57,8 +57,6 @@ It is in best practice that changes to the app from a fork should be in its own 
     3. Must be approved from the pull request
 * After the above is met, the changes must be merged.
 
-From here, when a release is ready, code will be built and then merged into the [real_beta branch](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/real_beta).
-
 ## Release Branch Guidelines
 
 Release branches are for Play Store releases.
