@@ -4,7 +4,7 @@ Hello! This page is for developers wanting to contribute to the code.
 
 Everyone must read the [LICENSE](https://github.com/rectangle-dbmi/Realtime-Port-Authority/blob/default/LICENSE) before deciding to contribute to the code.
 
-In addition, incoming contributers should contact one of [us](https://github.com/orgs/rectangle-dbmi/teams/core) before contributing to the project so we can add you to the team!
+In addition, incoming contributers should contact one of [us](https://github.com/orgs/rectangle-dbmi/teams/core) to let us know that you will be making pull requests for the project.
 
 In addition, if you want to directly communicate with us, please notify [us](https://github.com/orgs/rectangle-dbmi/teams/core) and we'll give you an invite to join our [Slack Channel](https://rectanglel.slack.com).
 
