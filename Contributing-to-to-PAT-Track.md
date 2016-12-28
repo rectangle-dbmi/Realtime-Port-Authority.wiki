@@ -34,7 +34,7 @@ After you have been given permission, you must have the following:
     2. go to repo root
     3. open it using the repo's `settings.gradle`
 
-# Git Flow Guideline
+# Contribution Guideline
 
 There are two release branches, and the rest are considered code branches, where code is updated to. All code that will be put into the [default](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default) branch.
 
