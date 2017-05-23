@@ -1,4 +1,4 @@
-# Why is the app "not working"?
+# Why is the app not working?
 
 If you were wondering why the app is not working, it is not because the app decided to die. It is because Port Authority's servers for realtime data are down.
 
