@@ -4,7 +4,7 @@ If you were wondering why the app is not working, it is not because the app deci
 
 Official statement from Port Authority is [here](https://twitter.com/PGHtransit/status/866637055710945281).
 
-We get our data directly from Port Authority through a "hidden" version of this website: [TrueTime Port Authority](http://truetime.portauthority.org/bustime/home.jsp). We are not in any way affiliated with Port Authority. This is the only source of realtime data from Port Authority. Most other apps on the market use a mix of both this data and static data. The only exception to this is Tiramisu, who extrapolate bus locations based in a crowdsourced way.
+We get our data directly from Port Authority through a "hidden" version of this website: [TrueTime Port Authority](http://truetime.portauthority.org/bustime/home.jsp) (for the more tech-savvy, through a REST-ish API). We are not in any way affiliated with Port Authority. This is the only source of realtime data from Port Authority. Most other apps on the market use a mix of both this data and static data. The only exception to this is Tiramisu, who extrapolate bus locations based in a crowdsourced way.
 
 Using the [TrueTime data](http://truetime.portauthority.org/bustime/home.jsp) was a deliberate and philosophical  design choice for our application since this is the most truthful among all other data points that we can use to tell you:
 
