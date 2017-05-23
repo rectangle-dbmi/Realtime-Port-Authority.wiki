@@ -1,6 +1,6 @@
 # Why is the app not working?
 
-If you were wondering why the app is not working, it is not because the app decided to die. It is because Port Authority's servers for realtime data are down.
+Port Authority's servers for realtime data are down.
 
 Official statement from Port Authority is [here](https://twitter.com/PGHtransit/status/866637055710945281).
 
