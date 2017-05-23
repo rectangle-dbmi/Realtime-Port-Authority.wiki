@@ -17,9 +17,7 @@ As a result, if the [TrueTime servers](http://truetime.portauthority.org/bustime
 
 # Why now in Increasing Frequency?
 
-The app has gone down in increasing frequency for the following reasons:
-
-* The API is owned by Clever Devices, and the actual servers are in their Cloud
+1. The API is owned by Clever Devices, and the actual servers are in their Cloud
 * GPS bus trackers connect to Port Authority via cell data and connect into the Port Authority IT Network. Port Authority pass that GPS data to Clever Devices.
 * They have been updating the IT Infrastrcuture for multiple reasons every Friday, including for the T to be on the system. Every step of the way, they've had issues
 * The breakage on May 19, 2017, was caused by a firewall upgrade that has completely borked the internal network of Port Authority and employees have limited access to their own servers. Port Authority's buses' cell data cannot connect to the Port Authority network.
