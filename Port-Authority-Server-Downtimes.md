@@ -9,7 +9,7 @@ We get our data directly from Port Authority through a "hidden" version of this 
 Using the [TrueTime data](http://truetime.portauthority.org/bustime/home.jsp) was a deliberate and philosophical  design choice for our application since this is the most truthful among all other data points that we can use to tell you:
 
 * Where a bus is
-* when a bus will come based on this real data
+* When a bus will come based on this real data
 
 If we add static schedule data to app, we will have lied about when the bus is coming to your stop since that data is almost never accurate for the most used bus lines.
 
