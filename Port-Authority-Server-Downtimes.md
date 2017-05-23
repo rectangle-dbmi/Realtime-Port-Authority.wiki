@@ -46,7 +46,7 @@ I know when the app is down only because when I use my own app, there will eithe
 
 In addition, we get lots of reviews, uninstalls, and emails about the issues.
 
-Unfortunately, we are unable, by the app's code find out when the servers are down. Reasons:
+Unfortunately, by code, we are enable to find out when the servers are down. Reasons:
 
 * If I poll for a popular bus route at 2PM and the servers are down, the TrueTime API will say that the call is successful and that no buses are on the road
 * If I poll for that same bus route at 4AM when no bus is running, the TrueTime API will say that the call is successful and that no buses are on the road
