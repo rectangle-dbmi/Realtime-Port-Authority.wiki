@@ -15,11 +15,11 @@ If we add static schedule data to app, we will have lied about when the bus is c
 
 As a result, if the [TrueTime servers](http://truetime.portauthority.org/bustime/home.jsp) are down, so is the app. Feel free to use any other application that gives you the static schedule data such as Transit or Google Maps in the meantime.
 
-# Why now in Increasing Frequency?
+# Why is this happening so much now?
 
 1. The API is owned by Clever Devices, and the actual servers are in their Cloud
 2. GPS bus trackers connect to Port Authority via cell data and connect into the Port Authority IT Network. Port Authority pass that GPS data to Clever Devices.
-3. They have been updating the IT Infrastructure for multiple reasons every Friday, including for the T to be on the system. Every step of the way, they've had issues
+3. They have been updating the IT Infrastructure for multiple reasons every Friday, including for the T to be on the system. Every step of the way, they've had issues.
 4. The breakage on May 19, 2017, was caused by a firewall upgrade that has completely borked the internal network of Port Authority and employees have limited access to their own servers. Port Authority's buses' cell data cannot connect to the Port Authority network.
 
 # How Can I Help Fix the Issue?
