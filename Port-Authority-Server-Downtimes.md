@@ -58,4 +58,4 @@ Unfortunately, **by code, we are unable to find out when the servers are down**.
 2. If I poll for that same bus route at 4AM when no bus is running, the TrueTime API will say that the call is successful and that no buses are on the road.
 3. Because of this, I'm unable to tell the difference of when the servers are down or up unless I add my own code to look for all the route's up times. This is unneeded man hours I will be pouring into the app for this.
 
-**Ideally, what should be happening instead is that the app should give me an error response code with a message why it's down any time I request for bus locations.** Currently, this isn't happening, and I am trying to get Port Authority to tell Clever Devices to make this change on the TrueTime API.
+**Ideally, what should be happening instead is that the TrueTimeAPI should give me an error response code with a message why it's down any time I request for bus locations.** Currently, this isn't happening, and I am trying to get Port Authority to tell Clever Devices to make this change on the TrueTime API.
