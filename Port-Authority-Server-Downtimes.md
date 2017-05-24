@@ -2,7 +2,7 @@
 
 ### Port Authority's servers for realtime data are down.
 
-For the issue as of May 19, 2017, there is no ETA when the issue will be fixed.
+As of May 19, 2017, there is no ETA when the issue will be fixed.
 
 ### Official statement from Port Authority is [here](https://twitter.com/PGHtransit/status/866637055710945281).
 
