@@ -19,29 +19,16 @@ As a result, if the [TrueTime servers](http://truetime.portauthority.org/bustime
 
 # How can I fix the issue?
 
-The only way you can fix this issue is to **contact Port Authority about it**. Here are the following ways to tell them:
+### Contact Port Authority.
+
+Here are the following ways to tell them:
 
 * Port Authority's [Online Contact Form](http://www.portauthority.org/paac/RiderServices/CustomerService/Feedback.aspx)
 * Port Authority's Official Twitter Account [@PGHTransit](https://twitter.com/PGHtransit)
 
 There is currently a public discussion about this issue [here on Reddit](https://www.reddit.com/r/pittsburgh/comments/6cpdqm/truetimeportauthorityorg_broken/).
 
-**The following will not help with the issue:**
-
-* Reviewing the app on the Play Store (we still welcome all candid reviews of the app!)
-* Emailing us that the app is down
-* Reinstalling the app
-
-# How can I fix the issue?
-
-The only way you can fix this issue is to **contact Port Authority about it**. Here are the following ways to tell them:
-
-* Port Authority's [Online Contact Form](http://www.portauthority.org/paac/RiderServices/CustomerService/Feedback.aspx)
-* Port Authority's Official Twitter Account [@PGHTransit](https://twitter.com/PGHtransit)
-
-There is currently a public discussion about this issue [here on Reddit](https://www.reddit.com/r/pittsburgh/comments/6cpdqm/truetimeportauthorityorg_broken/).
-
-**The following will not help with the issue:**
+### The following will not help with the issue:
 
 * Reviewing the app on the Play Store (we still welcome all candid reviews of the app!)
 * Emailing us that the app is down
