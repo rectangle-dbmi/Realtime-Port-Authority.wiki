@@ -26,7 +26,7 @@ As a result, if the [TrueTime servers](http://truetime.portauthority.org/bustime
 
 This information was obtained by me contacting an internal employee
 
-# How Can I Help Fix the Issue?
+# How Can I help fix the issue?
 
 The only way you can fix this issue is to **contact Port Authority about it**. Here are the following ways to tell them:
 
