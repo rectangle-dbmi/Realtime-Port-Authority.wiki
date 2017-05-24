@@ -6,7 +6,7 @@ As of May 19, 2017, there is no ETA when the issue will be fixed.
 
 ### Official statement from Port Authority is [here](https://twitter.com/PGHtransit/status/866637055710945281).
 
-We get our data directly from Port Authority through a "hidden" version of this website: [TrueTime Port Authority](http://truetime.portauthority.org/bustime/home.jsp) (for the more tech-savvy, through a REST-ish API). We are not in any way affiliated with Port Authority. This is the only source of realtime data from Port Authority. Most other apps on the market use a mix of both this data and static data. The only exception to this is Tiramisu, who extrapolate bus locations based in a crowdsourced way.
+We get our data directly from Port Authority through a "hidden" version of this website: [TrueTime Port Authority](http://truetime.portauthority.org/bustime/home.jsp) (for the more tech-savvy, through a REST-ish API). We are not in any way affiliated with Port Authority. This is the only source of realtime data from Port Authority. Most other apps on the market use a mix of both this data and static data.
 
 Using the [TrueTime data](http://truetime.portauthority.org/bustime/home.jsp) was a deliberate and philosophical  design choice for our application since this is the most truthful among all other data points that we can use to tell you:
 
@@ -15,7 +15,7 @@ Using the [TrueTime data](http://truetime.portauthority.org/bustime/home.jsp) wa
 
 If we add static schedule data to app, we will have lied about when the bus is coming to your stop since that data is almost never accurate for the most used bus lines.
 
-As a result, if the [TrueTime servers](http://truetime.portauthority.org/bustime/home.jsp) are down, so is the app. Feel free to use any other application that gives you the static schedule data such as Transit or Google Maps in the meantime.
+As a result, if the [TrueTime servers](http://truetime.portauthority.org/bustime/home.jsp) are down, so is the app. If you feel you still want some sort of data, free to use any other application that gives you the static schedule data.
 
 # Why is this happening so much now?
 
