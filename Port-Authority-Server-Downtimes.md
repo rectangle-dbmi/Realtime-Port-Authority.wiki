@@ -1,6 +1,6 @@
 # Why is the app not working?
 
-### Port Authority's servers that hosts realtime bus data are down.
+### Port Authority's servers that host realtime bus data are down.
 
 As of May 19, 2017, there is no ETA when the issue will be fixed.
 
