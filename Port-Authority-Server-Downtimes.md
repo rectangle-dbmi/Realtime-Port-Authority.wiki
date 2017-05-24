@@ -17,16 +17,7 @@ If we add static schedule data to app, we will have lied about when the bus is c
 
 As a result, if the [TrueTime servers](http://truetime.portauthority.org/bustime/home.jsp) are down, so is the app. If you feel you still want some sort of data, free to use any other application that gives you the static schedule data.
 
-# Why is this happening so much now?
-
-1. The API is owned by Clever Devices, and the actual servers are in their Cloud.
-2. GPS bus trackers connect to Port Authority via cell data and connect into the Port Authority IT Network. Port Authority pass that GPS data to Clever Devices.
-3. They have been updating the IT Infrastructure for multiple reasons every Friday, including for the T to be on the system. Every step of the way, they've had issues.
-4. The breakage on May 19, 2017, was caused by a firewall upgrade that has completely borked the internal network of Port Authority and employees have limited access to their own servers. Port Authority's buses' cell data cannot connect to the Port Authority network.
-
-This information was obtained by me contacting an internal employee
-
-# How can I help fix the issue?
+# How can I fix the issue?
 
 The only way you can fix this issue is to **contact Port Authority about it**. Here are the following ways to tell them:
 
@@ -40,6 +31,30 @@ There is currently a public discussion about this issue [here on Reddit](https:/
 * Reviewing the app on the Play Store (we still welcome all candid reviews of the app!)
 * Emailing us that the app is down
 * Reinstalling the app
+
+# How can I fix the issue?
+
+The only way you can fix this issue is to **contact Port Authority about it**. Here are the following ways to tell them:
+
+* Port Authority's [Online Contact Form](http://www.portauthority.org/paac/RiderServices/CustomerService/Feedback.aspx)
+* Port Authority's Official Twitter Account [@PGHTransit](https://twitter.com/PGHtransit)
+
+There is currently a public discussion about this issue [here on Reddit](https://www.reddit.com/r/pittsburgh/comments/6cpdqm/truetimeportauthorityorg_broken/).
+
+**The following will not help with the issue:**
+
+* Reviewing the app on the Play Store (we still welcome all candid reviews of the app!)
+* Emailing us that the app is down
+* Reinstalling the app
+
+# Why is this happening so much now?
+
+1. The API is owned by Clever Devices, and the actual servers are in their Cloud.
+2. GPS bus trackers connect to Port Authority via cell data and connect into the Port Authority IT Network. Port Authority pass that GPS data to Clever Devices.
+3. They have been updating the IT Infrastructure for multiple reasons every Friday, including for the T to be on the system. Every step of the way, they've had issues.
+4. The breakage on May 19, 2017, was caused by a firewall upgrade that has completely borked the internal network of Port Authority and employees have limited access to their own servers. Port Authority's buses' cell data cannot connect to the Port Authority network.
+
+This information was obtained by me contacting an internal employee.
 
 # Do you know when the app goes down?
 
