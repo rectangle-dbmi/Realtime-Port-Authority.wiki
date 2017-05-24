@@ -13,7 +13,7 @@ Using the [TrueTime data](http://truetime.portauthority.org/bustime/home.jsp) wa
 * Where a bus is
 * When a bus will come based on this real data
 
-If we add static schedule data to app, we will have lied about when the bus is coming to your stop since that data is almost never accurate for the most used bus lines.
+If we add static schedule data to the app, we will have lied about when the bus is coming to your stop since that data is almost never accurate for the most used bus lines.
 
 As a result, if the [TrueTime servers](http://truetime.portauthority.org/bustime/home.jsp) are down, so is the app. If you feel you still want some sort of data, free to use any other application that gives you the static schedule data.
 
