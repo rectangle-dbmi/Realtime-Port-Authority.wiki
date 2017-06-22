@@ -2,13 +2,11 @@
 
 ### Port Authority's servers that host realtime bus data are down.
 
-As of May 19, 2017, there is no ETA when the issue will be fixed.
-
-### Official statement from Port Authority is [here](http://www.portauthority.org/paac/Default.aspx?tabid=124&newsid901=1763&Realtime-bus-information-issues). _EDIT: It's back up as of May 24, 2017, 6:40 PM._ 
+As of June 22, 2017, there is no ETA when the servers will be back up.
 
 We get our data directly from Port Authority through a "hidden" version of this website: [TrueTime Port Authority](http://truetime.portauthority.org/bustime/home.jsp) (for the more tech-savvy, through a REST-ish API). We are not in any way affiliated with Port Authority. This is the only source of realtime data from Port Authority. Most other apps on the market use a mix of both this data and static data.
 
-Using the [TrueTime data](http://truetime.portauthority.org/bustime/home.jsp) was a deliberate and philosophical  design choice for our application since this is the most truthful among all other data points that we can use to tell you:
+Using the [TrueTime data](http://truetime.portauthority.org/bustime/home.jsp) was a deliberate and philosophical design choice for our application since this is the most truthful among all other data points that we can use to tell you:
 
 * Where a bus is
 * When a bus will come based on this real data
