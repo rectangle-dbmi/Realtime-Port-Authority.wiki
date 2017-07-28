@@ -2,7 +2,7 @@
 
 ### Port Authority's servers that host realtime bus data are down.
 
-As of June 22, 2017, there is no ETA when the servers will be back up. EDIT: Back up since 3PM June 22, 2017.
+As of July 28, 2017, there is no ETA when the servers will be back up.
 
 We get our data directly from Port Authority through a "hidden" version of this website: [TrueTime Port Authority](http://truetime.portauthority.org/bustime/home.jsp) (for the more tech-savvy, through a REST-ish API). We are not in any way affiliated with Port Authority. This is the only source of realtime data from Port Authority. Most other apps on the market use a mix of both this data and static data.
 
