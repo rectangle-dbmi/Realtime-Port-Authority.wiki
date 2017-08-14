@@ -67,8 +67,8 @@ It is in best practice that changes to the app from a fork should be in its own 
 * All features must be branched from here.
 * All code from features will be...
     1. At least in the beta 
-    - Must be pull requested
-    - Must be approved from the pull request
+    2. Must be pull requested
+    3. Must be approved from the pull request
 * After the above is met, the changes must be merged.
 
 ## Release Branch Guidelines
