@@ -48,7 +48,7 @@ If making a new feature, it *must* be in *Kotlin*. Rules:
     2. write in existing java class, but create issue to write class in Kotlin
 3. If making unit tests, either:
     1. Add to existing Kotlin test class
-    2. If tests for specific suite is in java only....
+    2. If tests for specific suite is in java, either:
         1. rewrite test in Kotlin, then add test cases
         2. Create new Kotlin class, create ticket to move java test cases in Kotlin
 
