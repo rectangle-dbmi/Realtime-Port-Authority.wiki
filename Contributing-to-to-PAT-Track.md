@@ -38,6 +38,20 @@ After you have been given permission, you must have the following:
 
 There are two release branches, and the rest are considered code branches, where code is updated to. All code that will be put into the [default](https://github.com/rectangle-dbmi/Realtime-Port-Authority/tree/default) branch.
 
+## Language Guidelines
+
+If making a new feature, it *must* be in *Kotlin*. Rules:
+
+1. If you need to make a new class file, write in Kotlin. Otherwise, I won't accept the pull request.
+- If you want to add to existing classes, do 1 of two things:
+    1. Rewrite class in kotlin (preferred, not required)
+    - write in existing java class, but create issue to write class in Kotlin
+- If making unit tests, either:
+    1. Add to existing Kotlin test class
+    - If tests for specific suite is in java only....
+        1. rewrite test in Kotlin, then add test cases
+        - Create new Kotlin class, create ticket to move java test cases in Kotlin
+
 ## Pushing Your Code to the App
 
 It is in best practice that changes to the app from a fork should be in its own feature branch.
@@ -52,9 +66,9 @@ It is in best practice that changes to the app from a fork should be in its own 
 * Never make pull requests from your fork's default branch.
 * All features must be branched from here.
 * All code from features will be...
-    1. At least in the beta stage
-    2. Must be pull requested
-    3. Must be approved from the pull request
+    1. At least in the beta 
+    - Must be pull requested
+    - Must be approved from the pull request
 * After the above is met, the changes must be merged.
 
 ## Release Branch Guidelines
