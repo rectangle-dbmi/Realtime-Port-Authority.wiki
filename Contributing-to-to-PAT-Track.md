@@ -43,14 +43,14 @@ There are two release branches, and the rest are considered code branches, where
 If making a new feature, it *must* be in *Kotlin*. Rules:
 
 1. If you need to make a new class file, write in Kotlin. Otherwise, I won't accept the pull request.
-- If you want to add to existing classes, do 1 of two things:
+2. If you want to add to existing classes, do 1 of two things:
     1. Rewrite class in kotlin (preferred, not required)
-    - write in existing java class, but create issue to write class in Kotlin
-- If making unit tests, either:
+    2. write in existing java class, but create issue to write class in Kotlin
+3. If making unit tests, either:
     1. Add to existing Kotlin test class
-    - If tests for specific suite is in java only....
+    2. If tests for specific suite is in java only....
         1. rewrite test in Kotlin, then add test cases
-        - Create new Kotlin class, create ticket to move java test cases in Kotlin
+        2. Create new Kotlin class, create ticket to move java test cases in Kotlin
 
 ## Pushing Your Code to the App
 
