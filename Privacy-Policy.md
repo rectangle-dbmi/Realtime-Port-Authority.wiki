@@ -49,7 +49,7 @@ We may use information from or provided by you for the following purposes:
 * Restore your currently selected routes when you get another phone.
 * Cache route lines so that upon reopening, the app no longer has to ask PRT to retrieve the routes again. These are only stored for a week.
 
-## 5.C ETAs
+## 5.C. ETAs
 
 * Send the tapped stop's ID to PRT so that you know the ETA of each bus coming to the stop.
 * Send the tapped vehicle's ID to PRT so that you know the ETA of each bus coming to stops on its route.
@@ -106,7 +106,7 @@ We do not knowingly collect, use or disclose information from children under the
 
 We reserve the right to amend or change this Privacy Policy at any time without notice. In case of substantial changes to this Privacy Policy, we will alert you through our social media accounts within 30 days before such changes enter into effect. We will also update the privacy policy within the app on the date that such changes become effective. By using PAT Track, you agree to be bound by the version of the privacy policy displayed on the date upon which you use the app. If you do not accept the amended or changed Privacy Policy, you may not access, use or continue to use PAT Track. By continuing to access and use PAT Track, you are acknowledging your acceptance of the amendments and changes. In any case, we recommend that you consult this page regularly in order to be informed of any changes in this Privacy Policy.
 
-When we post changes to this Privacy Policy, we will revise the "last updated" date at the end of this Privacy Policy.
+When we post changes to this Privacy Policy, we will revise the "last updated" date at the end of this Privacy Policy. You are also free to see all [revisions](https://github.com/rectangle-dbmi/Realtime-Port-Authority/wiki/Privacy-Policy/_history), too.
 
 # 12. Contact Information
 
