@@ -67,7 +67,7 @@ The following are some examples of your options with regard to collection, use a
 
 We do not disclose your information to third parties without your explicit consent except for the following purposes:
 
-* When sending information to PRT, you therefore have consented to the [PRT TrueTime Terms of Use](PRT TrueTime Terms of Use).
+* When sending information to PRT, you therefore have consented to [PRT TrueTime's Terms of Use](https://truetime.portauthority.org/bustime/wireless/html/terms.jsp).
 * In case we are required to comply with applicable law and regulations and lawful requests or orders or if it is otherwise permitted by law (i.e., protect and defend our rights, situation that threatens life, health or safety, etc.).
 
 # 7.1 Third Party Software/Service
