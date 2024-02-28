@@ -102,13 +102,13 @@ We do not store your information on any server.
 
 We do not knowingly collect, use or disclose information from children under the age of 13. If we learn that we have collected information of a child under 13 without first receiving parental consent, we will take steps to delete such information within a reasonable time. If you have reason to believe that a child under the age of 13 has provided information to us, please contact us and we will take steps to delete such information within a reasonable time.
 
-11. Update
+# 11. Update
 
 We reserve the right to amend or change this Privacy Policy at any time without notice. In case of substantial changes to this Privacy Policy, we will alert you through our social media accounts within 30 days before such changes enter into effect. We will also update the privacy policy within the app on the date that such changes become effective. By using PAT Track, you agree to be bound by the version of the privacy policy displayed on the date upon which you use the app. If you do not accept the amended or changed Privacy Policy, you may not access, use or continue to use PAT Track. By continuing to access and use PAT Track, you are acknowledging your acceptance of the amendments and changes. In any case, we recommend that you consult this page regularly in order to be informed of any changes in this Privacy Policy.
 
 When we post changes to this Privacy Policy, we will revise the "last updated" date at the end of this Privacy Policy.
 
-12. Contact Information
+# 12. Contact Information
 
 If you have any questions or concerns about this Privacy Policy, please contact us by email at pat.realtime.tracker@gmail.com and we will examine and reply to all communications within reasonable delays.
 
